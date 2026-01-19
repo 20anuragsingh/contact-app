@@ -1,0 +1,12 @@
+.MuiAppBar-root {
+    background-color: #fff !important;
+    color: #000 !important;
+}
+
+.MuiIconButton-root{
+    color: #000 !important;
+}
+
+.MuiTypography-root{
+    color: #000 !important;
+}
