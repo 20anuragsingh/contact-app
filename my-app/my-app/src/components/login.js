@@ -30,6 +30,8 @@ const Login = () => {
     }
   };
 
+  
+
   const styles = {
     authContainer: {
       display: 'flex',
